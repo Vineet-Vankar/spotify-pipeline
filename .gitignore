@@ -1,0 +1,31 @@
+# --------------------
+# Environment variables
+# --------------------
+.env
+**/.env
+
+# --------------------
+# Airflow / Docker
+# --------------------
+docker/logs/
+
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --------------------
+# dbt (nested project)
+# --------------------
+spotify_dbt/logs/
+spotify_dbt/spotify_dbt/logs/
+spotify_dbt/spotify_dbt/target/
+spotify_dbt/spotify_dbt/dbt_packages/
+
+# --------------------
+# OS files
+# --------------------
+.DS_Store
